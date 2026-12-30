@@ -1,0 +1,749 @@
+{
+ "pop": {
+  "dj": "\u0130layda",
+  "voice": "female-01",
+  "lines": {
+   "station_id": [
+    {
+     "file": "assets/dj/pop/station_id_0.mp3",
+     "text": "PlayPulse Pop! En hit par\u00e7alar, en uzun yollar!",
+     "spoken": "Buras\u0131 Pley Pals Pop! En hit par\u00e7alar, en uzun yollar!"
+    },
+    {
+     "file": "assets/dj/pop/station_id_1.mp3",
+     "text": "Buras\u0131 PlayPulse Pop! DJ \u0130layda'yla yoldas\u0131n!",
+     "spoken": "Buras\u0131 Pley Pals Pop! Di cey \u0130layda'yla yoldas\u0131n!"
+    },
+    {
+     "file": "assets/dj/pop/station_id_2.mp3",
+     "text": "PlayPulse Pop! Sesi a\u00e7, keyfine bak!",
+     "spoken": "Pley Pals Pop! Sesi a\u00e7, keyfine bak!"
+    }
+   ],
+   "opening": [
+    {
+     "file": "assets/dj/pop/opening_0.mp3",
+     "text": "Yollardaki dostlar, merhaba! Ben \u0130layda! PlayPulse Pop'a ho\u015f geldiniz! Sesi sonuna kadar a\u00e7\u0131n!",
+     "spoken": "Yollardaki dostlar, merhaba! Ben \u0130layda! PlayPulse Pop'a ho\u015f geldiniz! Sesi sonuna kadar a\u00e7\u0131n!"
+    },
+    {
+     "file": "assets/dj/pop/opening_1.mp3",
+     "text": "Selam, selam! \u0130layda burada! Yeni playlist yay\u0131nda, bug\u00fcn yol bizim!",
+     "spoken": "Selam, selam! \u0130layda burada! Yeni pleylist yay\u0131nda, bug\u00fcn yol bizim!"
+    }
+   ],
+   "morning": [
+    {
+     "file": "assets/dj/pop/morning_0.mp3",
+     "text": "G\u00fcnayd\u0131n yollardaki dostlar! Kahveni ald\u0131ysan hadi bakal\u0131m, g\u00fczel bir sabah bizi bekliyor!",
+     "spoken": "G\u00fcnayd\u0131n yollardaki dostlar! Kahveni ald\u0131ysan hadi bakal\u0131m, g\u00fczel bir sabah bizi bekliyor!"
+    }
+   ],
+   "noon": [
+    {
+     "file": "assets/dj/pop/noon_0.mp3",
+     "text": "\u0130yi g\u00fcnler! \u00d6\u011fle g\u00fcne\u015fi tepede, tempo y\u00fcksek! PlayPulse Pop seninle!",
+     "spoken": "\u0130yi g\u00fcnler! \u00d6\u011fle g\u00fcne\u015fi tepede, tempo y\u00fcksek! Pley Pals Pop seninle!"
+    }
+   ],
+   "evening": [
+    {
+     "file": "assets/dj/pop/evening_0.mp3",
+     "text": "\u0130yi ak\u015famlar! G\u00fcn batarken PlayPulse Pop hep yan\u0131nda!",
+     "spoken": "\u0130yi ak\u015famlar! G\u00fcn batarken Pley Pals Pop hep yan\u0131nda!"
+    }
+   ],
+   "night": [
+    {
+     "file": "assets/dj/pop/night_0.mp3",
+     "text": "Gece oldu ama enerji bitmedi! \u0130layda burada, ritim devam ediyor!",
+     "spoken": "Gece oldu ama enerji bitmedi! \u0130layda burada, ritim devam ediyor!"
+    }
+   ],
+   "transition": [
+    {
+     "file": "assets/dj/pop/transition_0.mp3",
+     "text": "Evet, harika bir par\u00e7ayd\u0131! Bak\u0131n, s\u0131radaki \u015fark\u0131 tempoyu hi\u00e7 d\u00fc\u015f\u00fcrm\u00fcyor!",
+     "spoken": "Evet, harika bir par\u00e7ayd\u0131! Bak\u0131n, s\u0131radaki \u015fark\u0131 tempoyu hi\u00e7 d\u00fc\u015f\u00fcrm\u00fcyor!"
+    },
+    {
+     "file": "assets/dj/pop/transition_1.mp3",
+     "text": "Hadi bakal\u0131m! \u015eimdi Kevin MacLeod'dan tam yol havas\u0131nda bir par\u00e7a geliyor!",
+     "spoken": "Hadi bakal\u0131m! \u015eimdi Kevin Meklaud'dan tam yol havas\u0131nda bir par\u00e7a geliyor!"
+    },
+    {
+     "file": "assets/dj/pop/transition_2.mp3",
+     "text": "Sesi biraz daha a\u00e7\u0131n! Bu par\u00e7a road trip i\u00e7in bi\u00e7ilmi\u015f kaftan!",
+     "spoken": "Sesi biraz daha a\u00e7\u0131n! Bu par\u00e7a rod trip i\u00e7in bi\u00e7ilmi\u015f kaftan!"
+    },
+    {
+     "file": "assets/dj/pop/transition_3.mp3",
+     "text": "Durmak yok! Yeni hit geliyor, eller direksiyonda!",
+     "spoken": "Durmak yok! Yeni hit geliyor, eller direksiyonda!"
+    }
+   ],
+   "game_road": [
+    {
+     "file": "assets/dj/pop/game_road_0.mp3",
+     "text": "Sultanbeyli Otoban\u0131 a\u00e7\u0131k, keyifler yerinde! S\u00fcr\u00fc\u015fe devam!",
+     "spoken": "Sultanbeyli Otoban\u0131 a\u00e7\u0131k, keyifler yerinde! S\u00fcr\u00fc\u015fe devam!"
+    },
+    {
+     "file": "assets/dj/pop/game_road_1.mp3",
+     "text": "Aydos eteklerinden esen r\u00fczg\u00e2rla bu \u015fark\u0131lar bir ba\u015fka g\u00fczel!",
+     "spoken": "Aydos eteklerinden esen r\u00fczg\u00e2rla bu \u015fark\u0131lar bir ba\u015fka g\u00fczel!"
+    }
+   ],
+   "game_traffic": [
+    {
+     "file": "assets/dj/pop/game_traffic_0.mp3",
+     "text": "Trafik biraz yo\u011fun ama dert etme! PlayPulse Pop'ta s\u0131k\u0131lmak yok!",
+     "spoken": "Trafik biraz yo\u011fun ama dert etme! Pley Pals Pop'ta s\u0131k\u0131lmak yok!"
+    }
+   ],
+   "game_rain": [
+    {
+     "file": "assets/dj/pop/game_rain_0.mp3",
+     "text": "Ya\u011fmur ba\u015flad\u0131! Silecekler ritim tutsun, biz yola devam edelim!",
+     "spoken": "Ya\u011fmur ba\u015flad\u0131! Silecekler ritim tutsun, biz yola devam edelim!"
+    }
+   ],
+   "game_night": [
+    {
+     "file": "assets/dj/pop/game_night_0.mp3",
+     "text": "\u015eehrin \u0131\u015f\u0131klar\u0131 yand\u0131! Gece s\u00fcr\u00fc\u015f\u00fcnde en parlak \u015fark\u0131lar burada!",
+     "spoken": "\u015eehrin \u0131\u015f\u0131klar\u0131 yand\u0131! Gece s\u00fcr\u00fc\u015f\u00fcnde en parlak \u015fark\u0131lar burada!"
+    }
+   ],
+   "game_speeding": [
+    {
+     "file": "assets/dj/pop/game_speeding_0.mp3",
+     "text": "Vay vay, biraz h\u0131zl\u0131 gidiyorsun! Dikkatli s\u00fcr, \u015fark\u0131lar bir yere ka\u00e7m\u0131yor!",
+     "spoken": "Vay vay, biraz h\u0131zl\u0131 gidiyorsun! Dikkatli s\u00fcr, \u015fark\u0131lar bir yere ka\u00e7m\u0131yor!"
+    }
+   ],
+   "game_crash": [
+    {
+     "file": "assets/dj/pop/game_crash_0.mp3",
+     "text": "Eyvah, dikkat! Bir \u015feyin yok umar\u0131m! Derin nefes al, devam!",
+     "spoken": "Eyvah, dikkat! Bir \u015feyin yok umar\u0131m! Derin nefes al, devam!"
+    }
+   ],
+   "ad": [
+    {
+     "file": "assets/dj/pop/ad_0.mp3",
+     "text": "K\u0131sa reklam: PlayPulse Benzinlik! Depoyu doldur, kahveni kap, radyoyu a\u00e7!",
+     "spoken": "K\u0131sa reklam: Pley Pals Benzinlik! Depoyu doldur, kahveni kap, radyoyu a\u00e7!"
+    },
+    {
+     "file": "assets/dj/pop/ad_1.mp3",
+     "text": "Reklam: S\u00fcper Parlak Oto Y\u0131kama! Araban o kadar parlar ki g\u00fcne\u015f g\u00f6zl\u00fc\u011f\u00fc \u015fart!",
+     "spoken": "Reklam: S\u00fcper Parlak Oto Y\u0131kama! Araban o kadar parlar ki g\u00fcne\u015f g\u00f6zl\u00fc\u011f\u00fc \u015fart!"
+    }
+   ]
+  }
+ },
+ "chill": {
+  "dj": "Ebru",
+  "voice": "female-03",
+  "lines": {
+   "station_id": [
+    {
+     "file": "assets/dj/chill/station_id_0.mp3",
+     "text": "PlayPulse Chill. Yava\u015fla, nefes al.",
+     "spoken": "Buras\u0131 Pley Pals \u00c7il. Yava\u015fla, nefes al."
+    },
+    {
+     "file": "assets/dj/chill/station_id_1.mp3",
+     "text": "Buras\u0131 PlayPulse Chill. Ebru'yla sakin bir yolculuk.",
+     "spoken": "Buras\u0131 Pley Pals \u00c7il. Ebru'yla sakin bir yolculuk."
+    },
+    {
+     "file": "assets/dj/chill/station_id_2.mp3",
+     "text": "PlayPulse Chill. Yol uzun, acele yok.",
+     "spoken": "Pley Pals \u00c7il. Yol uzun, acele yok."
+    }
+   ],
+   "opening": [
+    {
+     "file": "assets/dj/chill/opening_0.mp3",
+     "text": "Merhaba, yollardaki dostlar. Ben Ebru. PlayPulse Chill'desiniz. Rahat olun.",
+     "spoken": "Merhaba, yollardaki dostlar. Ben Ebru. Pley Pals \u00c7il'desiniz. Rahat olun."
+    },
+    {
+     "file": "assets/dj/chill/opening_1.mp3",
+     "text": "Selam, ben Ebru. Yumu\u015fak Lo-Fi ritimler ve huzurlu bir road trip ba\u015fl\u0131yor.",
+     "spoken": "Selam, ben Ebru. Yumu\u015fak lov fay ritimler ve huzurlu bir rod trip ba\u015fl\u0131yor."
+    }
+   ],
+   "morning": [
+    {
+     "file": "assets/dj/chill/morning_0.mp3",
+     "text": "G\u00fcnayd\u0131n. Sabah\u0131n sessizli\u011fi ve yumu\u015fak melodilerle g\u00fcne sakin ba\u015fla.",
+     "spoken": "G\u00fcnayd\u0131n. Sabah\u0131n sessizli\u011fi ve yumu\u015fak melodilerle g\u00fcne sakin ba\u015fla."
+    }
+   ],
+   "noon": [
+    {
+     "file": "assets/dj/chill/noon_0.mp3",
+     "text": "\u0130yi g\u00fcnler. \u00d6\u011fle tela\u015f\u0131ndan biraz uzakla\u015f, PlayPulse Chill yan\u0131nda.",
+     "spoken": "\u0130yi g\u00fcnler. \u00d6\u011fle tela\u015f\u0131ndan biraz uzakla\u015f, Pley Pals \u00c7il yan\u0131nda."
+    }
+   ],
+   "evening": [
+    {
+     "file": "assets/dj/chill/evening_0.mp3",
+     "text": "\u0130yi ak\u015famlar. G\u00fcn\u00fcn yorgunlu\u011funu yolda b\u0131rak, m\u00fczik aks\u0131n.",
+     "spoken": "\u0130yi ak\u015famlar. G\u00fcn\u00fcn yorgunlu\u011funu yolda b\u0131rak, m\u00fczik aks\u0131n."
+    }
+   ],
+   "night": [
+    {
+     "file": "assets/dj/chill/night_0.mp3",
+     "text": "\u0130yi geceler. Yol sakin, \u015fehir uykuda. Ebru burada.",
+     "spoken": "\u0130yi geceler. Yol sakin, \u015fehir uykuda. Ebru burada."
+    }
+   ],
+   "transition": [
+    {
+     "file": "assets/dj/chill/transition_0.mp3",
+     "text": "Evet, \u00e7ok yumu\u015fak bir ge\u00e7i\u015f. S\u0131radaki par\u00e7a yine dingin ve s\u0131cak.",
+     "spoken": "Evet, \u00e7ok yumu\u015fak bir ge\u00e7i\u015f. S\u0131radaki par\u00e7a yine dingin ve s\u0131cak."
+    },
+    {
+     "file": "assets/dj/chill/transition_1.mp3",
+     "text": "Bak\u0131n, yol akt\u0131k\u00e7a m\u00fczik de ak\u0131yor. Keyfini \u00e7\u0131kar\u0131n.",
+     "spoken": "Bak\u0131n, yol akt\u0131k\u00e7a m\u00fczik de ak\u0131yor. Keyfini \u00e7\u0131kar\u0131n."
+    },
+    {
+     "file": "assets/dj/chill/transition_2.mp3",
+     "text": "\u015eimdi Kevin MacLeod'dan huzurlu bir melodi geliyor.",
+     "spoken": "\u015eimdi Kevin Meklaud'dan huzurlu bir melodi geliyor."
+    },
+    {
+     "file": "assets/dj/chill/transition_3.mp3",
+     "text": "Sadece yol, manzara ve sakin bir groove. Dinlemeye devam.",
+     "spoken": "Sadece yol, manzara ve sakin bir gruv. Dinlemeye devam."
+    }
+   ],
+   "game_road": [
+    {
+     "file": "assets/dj/chill/game_road_0.mp3",
+     "text": "Aydos ormanlar\u0131n\u0131n kenar\u0131ndan ge\u00e7erken bu sakinlik insana iyi geliyor.",
+     "spoken": "Aydos ormanlar\u0131n\u0131n kenar\u0131ndan ge\u00e7erken bu sakinlik insana iyi geliyor."
+    },
+    {
+     "file": "assets/dj/chill/game_road_1.mp3",
+     "text": "Sultanbeyli Otoban\u0131 bug\u00fcn ne kadar ak\u0131c\u0131. Rahat bir s\u00fcr\u00fc\u015f.",
+     "spoken": "Sultanbeyli Otoban\u0131 bug\u00fcn ne kadar ak\u0131c\u0131. Rahat bir s\u00fcr\u00fc\u015f."
+    }
+   ],
+   "game_traffic": [
+    {
+     "file": "assets/dj/chill/game_traffic_0.mp3",
+     "text": "Trafik yava\u015flad\u0131ysa tela\u015f yok. M\u00fczik sakin, sen de sakin kal.",
+     "spoken": "Trafik yava\u015flad\u0131ysa tela\u015f yok. M\u00fczik sakin, sen de sakin kal."
+    }
+   ],
+   "game_rain": [
+    {
+     "file": "assets/dj/chill/game_rain_0.mp3",
+     "text": "Ya\u011fmur damlalar\u0131 cama vuruyor. Chill m\u00fczik i\u00e7in en g\u00fczel hava.",
+     "spoken": "Ya\u011fmur damlalar\u0131 cama vuruyor. \u00c7il m\u00fczik i\u00e7in en g\u00fczel hava."
+    }
+   ],
+   "game_night": [
+    {
+     "file": "assets/dj/chill/game_night_0.mp3",
+     "text": "Gece \u0131\u015f\u0131klar\u0131 yola yans\u0131yor. Sakin ve keyifli bir gece s\u00fcr\u00fc\u015f\u00fc.",
+     "spoken": "Gece \u0131\u015f\u0131klar\u0131 yola yans\u0131yor. Sakin ve keyifli bir gece s\u00fcr\u00fc\u015f\u00fc."
+    }
+   ],
+   "game_speeding": [
+    {
+     "file": "assets/dj/chill/game_speeding_0.mp3",
+     "text": "Biraz yava\u015fla istersen. Acelemiz yok, yolun tad\u0131n\u0131 \u00e7\u0131kar.",
+     "spoken": "Biraz yava\u015fla istersen. Acelemiz yok, yolun tad\u0131n\u0131 \u00e7\u0131kar."
+    }
+   ],
+   "game_crash": [
+    {
+     "file": "assets/dj/chill/game_crash_0.mp3",
+     "text": "Dikkatli ol l\u00fctfen. K\u0131sa bir nefes al, sakin devam et.",
+     "spoken": "Dikkatli ol l\u00fctfen. K\u0131sa bir nefes al, sakin devam et."
+    }
+   ],
+   "ad": [
+    {
+     "file": "assets/dj/chill/ad_0.mp3",
+     "text": "Reklam: PlayPulse Yol Kenar\u0131 Kahvesi. Dur, s\u0131cak bir kahve i\u00e7, sonra devam et.",
+     "spoken": "Reklam: Pley Pals Yol Kenar\u0131 Kahvesi. Dur, s\u0131cak bir kahve i\u00e7, sonra devam et."
+    },
+    {
+     "file": "assets/dj/chill/ad_1.mp3",
+     "text": "Reklam: Bulut Yast\u0131k. Uzun yoldan sonra eve d\u00f6n\u00fcnce rahat bir uyku i\u00e7in.",
+     "spoken": "Reklam: Bulut Yast\u0131k. Uzun yoldan sonra eve d\u00f6n\u00fcnce rahat bir uyku i\u00e7in."
+    }
+   ]
+  }
+ },
+ "rock": {
+  "dj": "Soner",
+  "voice": "male-03",
+  "lines": {
+   "station_id": [
+    {
+     "file": "assets/dj/rock/station_id_0.mp3",
+     "text": "PlayPulse Rock! Sesi sonuna kadar a\u00e7\u0131n!",
+     "spoken": "Pley Pals Rok! Sesi sonuna kadar a\u00e7\u0131n!"
+    },
+    {
+     "file": "assets/dj/rock/station_id_1.mp3",
+     "text": "Buras\u0131 PlayPulse Rock! Mikrofon Soner'da!",
+     "spoken": "Buras\u0131 Pley Pals Rok! Mikrofon Soner'da!"
+    },
+    {
+     "file": "assets/dj/rock/station_id_2.mp3",
+     "text": "PlayPulse Rock! Gitarlar yolda, tam gaz!",
+     "spoken": "Buras\u0131 Pley Pals Rok! Gitarlar yolda, tam gaz!"
+    }
+   ],
+   "opening": [
+    {
+     "file": "assets/dj/rock/opening_0.mp3",
+     "text": "Yollardaki dostlar! Ben Soner! PlayPulse Rock'tas\u0131n\u0131z! Sesi a\u00e7\u0131n, camlar\u0131 indirin!",
+     "spoken": "Yollardaki dostlar! Ben Soner! Pley Pals Rok'tas\u0131n\u0131z! Sesi a\u00e7\u0131n, camlar\u0131 indirin!"
+    },
+    {
+     "file": "assets/dj/rock/opening_1.mp3",
+     "text": "Evet, merhaba dostlar! Soner burada! Motor \u00e7al\u0131\u015ft\u0131ysa gitarlar da \u00e7al\u0131\u015fs\u0131n! Gidiyoruz!",
+     "spoken": "Evet, merhaba dostlar! Soner burada! Motor \u00e7al\u0131\u015ft\u0131ysa gitarlar da \u00e7al\u0131\u015fs\u0131n! Gidiyoruz!"
+    }
+   ],
+   "morning": [
+    {
+     "file": "assets/dj/rock/morning_0.mp3",
+     "text": "G\u00fcnayd\u0131n yollardaki dostlar! Kahve yetmezse PlayPulse Rock uyand\u0131r\u0131r!",
+     "spoken": "G\u00fcnayd\u0131n yollardaki dostlar! Kahve yetmezse Pley Pals Rok uyand\u0131r\u0131r!"
+    }
+   ],
+   "noon": [
+    {
+     "file": "assets/dj/rock/noon_0.mp3",
+     "text": "\u0130yi g\u00fcnler! \u00d6\u011fle s\u0131ca\u011f\u0131nda bile enerji tavan! PlayPulse Rock canl\u0131 yay\u0131nda!",
+     "spoken": "\u0130yi g\u00fcnler! \u00d6\u011fle s\u0131ca\u011f\u0131nda bile enerji tavan! Pley Pals Rok canl\u0131 yay\u0131nda!"
+    }
+   ],
+   "evening": [
+    {
+     "file": "assets/dj/rock/evening_0.mp3",
+     "text": "\u0130yi ak\u015famlar dostlar! G\u00fcn biter ama rock hi\u00e7 bitmez! Sesi a\u00e7\u0131n!",
+     "spoken": "\u0130yi ak\u015famlar dostlar! G\u00fcn biter ama rok hi\u00e7 bitmez! Sesi a\u00e7\u0131n!"
+    }
+   ],
+   "night": [
+    {
+     "file": "assets/dj/rock/night_0.mp3",
+     "text": "Gece oldu, yollar bo\u015fald\u0131! Tam gitarl\u0131k saat! Soner sizinle!",
+     "spoken": "Gece oldu, yollar bo\u015fald\u0131! Tam gitarl\u0131k saat! Soner sizinle!"
+    }
+   ],
+   "transition": [
+    {
+     "file": "assets/dj/rock/transition_0.mp3",
+     "text": "\u0130\u015fte bu! S\u0131radaki par\u00e7a tam gaz i\u00e7in geliyor! Hadi bakal\u0131m!",
+     "spoken": "\u0130\u015fte bu! S\u0131radaki par\u00e7a tam gaz i\u00e7in geliyor! Hadi bakal\u0131m!"
+    },
+    {
+     "file": "assets/dj/rock/transition_1.mp3",
+     "text": "Bak\u0131n, \u015fimdi Kevin MacLeod'dan sert bir gitar par\u00e7as\u0131 geliyor! Haz\u0131r olun!",
+     "spoken": "Bak\u0131n, \u015fimdi Kevin Meklaud'dan sert bir gitar par\u00e7as\u0131 geliyor! Haz\u0131r olun!"
+    },
+    {
+     "file": "assets/dj/rock/transition_2.mp3",
+     "text": "Evet, tempo d\u00fc\u015fm\u00fcyor! Bir sonraki rock par\u00e7as\u0131 yolda!",
+     "spoken": "Evet, tempo d\u00fc\u015fm\u00fcyor! Bir sonraki rok par\u00e7as\u0131 yolda!"
+    },
+    {
+     "file": "assets/dj/rock/transition_3.mp3",
+     "text": "Live yay\u0131nday\u0131z! Sesi biraz daha a\u00e7\u0131n, asfalt titresin!",
+     "spoken": "Layv yay\u0131nday\u0131z! Sesi biraz daha a\u00e7\u0131n, asfalt titresin!"
+    }
+   ],
+   "game_road": [
+    {
+     "file": "assets/dj/rock/game_road_0.mp3",
+     "text": "Sultanbeyli Otoban\u0131 bu ak\u015fam yine bizim! Gitarlar y\u00fcksek, yol a\u00e7\u0131k!",
+     "spoken": "Sultanbeyli Otoban\u0131 bu ak\u015fam yine bizim! Gitarlar y\u00fcksek, yol a\u00e7\u0131k!"
+    },
+    {
+     "file": "assets/dj/rock/game_road_1.mp3",
+     "text": "Aydos virajlar\u0131 ba\u015fl\u0131yor! Eller direksiyonda, g\u00f6zler yolda!",
+     "spoken": "Aydos virajlar\u0131 ba\u015fl\u0131yor! Eller direksiyonda, g\u00f6zler yolda!"
+    }
+   ],
+   "game_traffic": [
+    {
+     "file": "assets/dj/rock/game_traffic_0.mp3",
+     "text": "Trafik s\u0131k\u0131\u015ft\u0131ysa dert etme! M\u00fczi\u011fi a\u00e7, korna yerine gitar dinle!",
+     "spoken": "Trafik s\u0131k\u0131\u015ft\u0131ysa dert etme! M\u00fczi\u011fi a\u00e7, korna yerine gitar dinle!"
+    }
+   ],
+   "game_rain": [
+    {
+     "file": "assets/dj/rock/game_rain_0.mp3",
+     "text": "Ya\u011fmur ya\u011f\u0131yor, asfalt \u0131slak! Dikkatli s\u00fcr ama rock'tan vazge\u00e7me!",
+     "spoken": "Ya\u011fmur ya\u011f\u0131yor, asfalt \u0131slak! Dikkatli s\u00fcr ama roktan vazge\u00e7me!"
+    }
+   ],
+   "game_night": [
+    {
+     "file": "assets/dj/rock/game_night_0.mp3",
+     "text": "Farlar a\u00e7\u0131k, gece yolu bizim! PlayPulse Rock sabaha kadar burada!",
+     "spoken": "Farlar a\u00e7\u0131k, gece yolu bizim! Pley Pals Rok sabaha kadar burada!"
+    }
+   ],
+   "game_speeding": [
+    {
+     "file": "assets/dj/rock/game_speeding_0.mp3",
+     "text": "Oo, tam gaz gidiyorsun! G\u00fczel ama freni de unutma dostum!",
+     "spoken": "Oo, tam gaz gidiyorsun! G\u00fczel ama freni de unutma dostum!"
+    }
+   ],
+   "game_crash": [
+    {
+     "file": "assets/dj/rock/game_crash_0.mp3",
+     "text": "Hop! Sert bir dokunu\u015f oldu! Toparlan dostum, yol devam ediyor!",
+     "spoken": "Hop! Sert bir dokunu\u015f oldu! Toparlan dostum, yol devam ediyor!"
+    }
+   ],
+   "ad": [
+    {
+     "file": "assets/dj/rock/ad_0.mp3",
+     "text": "Reklam: PlayPulse Enerji \u0130\u00e7ece\u011fi! Uzun yolda g\u00f6zler a\u00e7\u0131k, gitarlar a\u00e7\u0131k!",
+     "spoken": "Reklam: Pley Pals Enerji \u0130\u00e7ece\u011fi! Uzun yolda g\u00f6zler a\u00e7\u0131k, gitarlar a\u00e7\u0131k!"
+    },
+    {
+     "file": "assets/dj/rock/ad_1.mp3",
+     "text": "Reklam: \u00c7elik Lastik! Virajda yol tutu\u015f, yolda g\u00fcven!",
+     "spoken": "Reklam: \u00c7elik Lastik! Virajda yol tutu\u015f, yolda g\u00fcven!"
+    }
+   ]
+  }
+ },
+ "caz": {
+  "dj": "Selen",
+  "voice": "female-02",
+  "lines": {
+   "station_id": [
+    {
+     "file": "assets/dj/caz/station_id_0.mp3",
+     "text": "PlayPulse Caz. Geceye yak\u0131\u015fan sesler.",
+     "spoken": "Pley Pals, caz radyosu. Geceye yak\u0131\u015fan sesler."
+    },
+    {
+     "file": "assets/dj/caz/station_id_1.mp3",
+     "text": "Buras\u0131 PlayPulse Caz. Selen'le gece yolculu\u011fu.",
+     "spoken": "Buras\u0131 Pley Pals, caz radyosu. Selen'le gece yolculu\u011fu."
+    },
+    {
+     "file": "assets/dj/caz/station_id_2.mp3",
+     "text": "PlayPulse Caz. Sadece m\u00fczik de\u011fil, atmosfer.",
+     "spoken": "Pley Pals, caz radyosu. Sadece m\u00fczik de\u011fil, atmosfer."
+    }
+   ],
+   "opening": [
+    {
+     "file": "assets/dj/caz/opening_0.mp3",
+     "text": "\u0130yi ak\u015famlar, yollardaki dostlar! Ben Selen. Buras\u0131 PlayPulse Caz. Gece yolu bizim!",
+     "spoken": "\u0130yi ak\u015famlar, yollardaki dostlar! Ben Selen. Buras\u0131 Pley Pals, caz radyosu. Gece yolu bizim!"
+    },
+    {
+     "file": "assets/dj/caz/opening_1.mp3",
+     "text": "Merhaba, ben Selen. Bak\u0131n, \u0131\u015f\u0131klar k\u0131s\u0131ld\u0131, m\u00fczik a\u00e7\u0131ld\u0131. Keyifli yolculuklar!",
+     "spoken": "Merhaba, ben Selen. Bak\u0131n, \u0131\u015f\u0131klar k\u0131s\u0131ld\u0131, m\u00fczik a\u00e7\u0131ld\u0131. Keyifli yolculuklar!"
+    }
+   ],
+   "morning": [
+    {
+     "file": "assets/dj/caz/morning_0.mp3",
+     "text": "G\u00fcnayd\u0131n. Sabah kahvesine yak\u0131\u015fan zarif bir caz se\u00e7kisiyle g\u00fcne ba\u015flayal\u0131m.",
+     "spoken": "G\u00fcnayd\u0131n. Sabah kahvesine yak\u0131\u015fan zarif bir caz se\u00e7kisiyle g\u00fcne ba\u015flayal\u0131m."
+    }
+   ],
+   "noon": [
+    {
+     "file": "assets/dj/caz/noon_0.mp3",
+     "text": "\u0130yi g\u00fcnler. \u00d6\u011fle saatlerinde \u015fehre \u015f\u0131k bir mola. PlayPulse Caz yay\u0131nda.",
+     "spoken": "\u0130yi g\u00fcnler. \u00d6\u011fle saatlerinde \u015fehre \u015f\u0131k bir mola. Pley Pals, caz radyosu yay\u0131nda."
+    }
+   ],
+   "evening": [
+    {
+     "file": "assets/dj/caz/evening_0.mp3",
+     "text": "\u0130yi ak\u015famlar. G\u00fcn batarken \u015fehir \u0131\u015f\u0131klar\u0131 yan\u0131yor, caz ba\u015fl\u0131yor.",
+     "spoken": "\u0130yi ak\u015famlar. G\u00fcn batarken \u015fehir \u0131\u015f\u0131klar\u0131 yan\u0131yor, caz ba\u015fl\u0131yor."
+    }
+   ],
+   "night": [
+    {
+     "file": "assets/dj/caz/night_0.mp3",
+     "text": "\u0130yi geceler. \u015eehir uyuyor, biz yolday\u0131z. Selen sizinle.",
+     "spoken": "\u0130yi geceler. \u015eehir uyuyor, biz yolday\u0131z. Selen sizinle."
+    }
+   ],
+   "transition": [
+    {
+     "file": "assets/dj/caz/transition_0.mp3",
+     "text": "Evet, \u00e7ok zarif bir par\u00e7ayd\u0131. \u015eimdi s\u0131rada geceye yak\u0131\u015fan yeni bir melodi var.",
+     "spoken": "Evet, \u00e7ok zarif bir par\u00e7ayd\u0131. \u015eimdi s\u0131rada geceye yak\u0131\u015fan yeni bir melodi var."
+    },
+    {
+     "file": "assets/dj/caz/transition_1.mp3",
+     "text": "Bak\u0131n, \u015fimdi Kevin MacLeod'dan s\u0131cak bir caz par\u00e7as\u0131 geliyor.",
+     "spoken": "Bak\u0131n, \u015fimdi Kevin Meklaud'dan s\u0131cak bir caz par\u00e7as\u0131 geliyor."
+    },
+    {
+     "file": "assets/dj/caz/transition_2.mp3",
+     "text": "M\u00fczik ak\u0131yor, yol sakin. Keyifle dinleyin.",
+     "spoken": "M\u00fczik ak\u0131yor, yol sakin. Keyifle dinleyin."
+    },
+    {
+     "file": "assets/dj/caz/transition_3.mp3",
+     "text": "\u015eimdi saksafon ve piyano zaman\u0131. \u0130yi dinlemeler.",
+     "spoken": "\u015eimdi saksafon ve piyano zaman\u0131. \u0130yi dinlemeler."
+    }
+   ],
+   "game_road": [
+    {
+     "file": "assets/dj/caz/game_road_0.mp3",
+     "text": "Sultanbeyli Otoban\u0131 gece bir ba\u015fka g\u00fczel. Caz bu yola \u00e7ok yak\u0131\u015f\u0131yor.",
+     "spoken": "Sultanbeyli Otoban\u0131 gece bir ba\u015fka g\u00fczel. Caz bu yola \u00e7ok yak\u0131\u015f\u0131yor."
+    },
+    {
+     "file": "assets/dj/caz/game_road_1.mp3",
+     "text": "Aydos tepelerine do\u011fru \u00e7\u0131karken manzara ve m\u00fczik harika bir uyum i\u00e7inde.",
+     "spoken": "Aydos tepelerine do\u011fru \u00e7\u0131karken manzara ve m\u00fczik harika bir uyum i\u00e7inde."
+    }
+   ],
+   "game_traffic": [
+    {
+     "file": "assets/dj/caz/game_traffic_0.mp3",
+     "text": "Trafik a\u011f\u0131r ilerliyor ama sab\u0131rla, keyifle. Caz varken zaman g\u00fczel ge\u00e7er.",
+     "spoken": "Trafik a\u011f\u0131r ilerliyor ama sab\u0131rla, keyifle. Caz varken zaman g\u00fczel ge\u00e7er."
+    }
+   ],
+   "game_rain": [
+    {
+     "file": "assets/dj/caz/game_rain_0.mp3",
+     "text": "Gece ya\u011fmuru ve caz. Daha g\u00fczel bir e\u015fle\u015fme zor bulunur.",
+     "spoken": "Gece ya\u011fmuru ve caz. Daha g\u00fczel bir e\u015fle\u015fme zor bulunur."
+    }
+   ],
+   "game_night": [
+    {
+     "file": "assets/dj/caz/game_night_0.mp3",
+     "text": "Gece yolculu\u011fu ba\u015flad\u0131. I\u015f\u0131klar k\u0131s\u0131k, m\u00fczik s\u0131cak.",
+     "spoken": "Gece yolculu\u011fu ba\u015flad\u0131. I\u015f\u0131klar k\u0131s\u0131k, m\u00fczik s\u0131cak."
+    }
+   ],
+   "game_speeding": [
+    {
+     "file": "assets/dj/caz/game_speeding_0.mp3",
+     "text": "Biraz sakin, acelesi yok. Gece uzun, tad\u0131n\u0131 \u00e7\u0131kar\u0131n.",
+     "spoken": "Biraz sakin, acelesi yok. Gece uzun, tad\u0131n\u0131 \u00e7\u0131kar\u0131n."
+    }
+   ],
+   "game_crash": [
+    {
+     "file": "assets/dj/caz/game_crash_0.mp3",
+     "text": "Aman dikkat! \u015e\u0131k bir s\u00fcr\u00fc\u015f i\u00e7in biraz daha \u00f6zen.",
+     "spoken": "Aman dikkat! \u015e\u0131k bir s\u00fcr\u00fc\u015f i\u00e7in biraz daha \u00f6zen."
+    }
+   ],
+   "ad": [
+    {
+     "file": "assets/dj/caz/ad_0.mp3",
+     "text": "Reklam: PlayPulse Gece Kitabevi. Uzun yolculuklar, g\u00fczel hik\u00e2yeler.",
+     "spoken": "Reklam: Pley Pals Gece Kitabevi. Uzun yolculuklar, g\u00fczel hik\u00e2yeler."
+    },
+    {
+     "file": "assets/dj/caz/ad_1.mp3",
+     "text": "Reklam: Kadife Espresso. Gece s\u00fcr\u00fc\u015f\u00fcnde zarif bir mola.",
+     "spoken": "Reklam: Kadife Espresso. Gece s\u00fcr\u00fc\u015f\u00fcnde zarif bir mola."
+    }
+   ]
+  }
+ },
+ "rap": {
+  "dj": "Soner",
+  "voice": "male-03",
+  "lines": {
+   "station_id": [
+    {
+     "file": "assets/dj/rap/station_id_0.mp3",
+     "text": "PlayPulse Rap! Ritim burada, sen de burada!",
+     "spoken": "Pley Pals Rep! Ritim burada, sen de burada!"
+    },
+    {
+     "file": "assets/dj/rap/station_id_1.mp3",
+     "text": "Buras\u0131 PlayPulse Rap! Mikrofon Soner'da!",
+     "spoken": "Buras\u0131 Pley Pals Rep! Mikrofon Soner'da!"
+    },
+    {
+     "file": "assets/dj/rap/station_id_2.mp3",
+     "text": "PlayPulse Rap! Baslar\u0131 a\u00e7, ritmi yakala!",
+     "spoken": "Buras\u0131 Pley Pals Rep! Baslar\u0131 a\u00e7, ritmi yakala!"
+    }
+   ],
+   "opening": [
+    {
+     "file": "assets/dj/rap/opening_0.mp3",
+     "text": "Yollardaki dostlar! Ben Soner! PlayPulse Rap'tesiniz! Baslar\u0131 a\u00e7\u0131n, hadi gidelim!",
+     "spoken": "Yollardaki dostlar! Ben Soner! Pley Pals Rep'tesiniz! Baslar\u0131 a\u00e7\u0131n, hadi gidelim!"
+    },
+    {
+     "file": "assets/dj/rap/opening_1.mp3",
+     "text": "Selam s\u00fcr\u00fcc\u00fcler! Soner burada! Sert beatler haz\u0131r, ritim hi\u00e7 durmuyor!",
+     "spoken": "Selam s\u00fcr\u00fcc\u00fcler! Soner burada! Sert bitler haz\u0131r, ritim hi\u00e7 durmuyor!"
+    }
+   ],
+   "morning": [
+    {
+     "file": "assets/dj/rap/morning_0.mp3",
+     "text": "G\u00fcnayd\u0131n! G\u00fcne y\u00fcksek tempo ve sa\u011flam beatlerle ba\u015fl\u0131yoruz! Hadi bakal\u0131m!",
+     "spoken": "G\u00fcnayd\u0131n! G\u00fcne y\u00fcksek tempo ve sa\u011flam bitlerle ba\u015fl\u0131yoruz! Hadi bakal\u0131m!"
+    }
+   ],
+   "noon": [
+    {
+     "file": "assets/dj/rap/noon_0.mp3",
+     "text": "\u0130yi g\u00fcnler! \u00d6\u011fle vaktinde bile tempo zirvede! PlayPulse Rap yay\u0131nda!",
+     "spoken": "\u0130yi g\u00fcnler! \u00d6\u011fle vaktinde bile tempo zirvede! Pley Pals Rep yay\u0131nda!"
+    }
+   ],
+   "evening": [
+    {
+     "file": "assets/dj/rap/evening_0.mp3",
+     "text": "\u0130yi ak\u015famlar! \u015eehir \u0131s\u0131n\u0131yor, PlayPulse Rap'te baslar y\u00fckseliyor!",
+     "spoken": "\u0130yi ak\u015famlar! \u015eehir \u0131s\u0131n\u0131yor, Pley Pals Rep'te baslar y\u00fckseliyor!"
+    }
+   ],
+   "night": [
+    {
+     "file": "assets/dj/rap/night_0.mp3",
+     "text": "Gece oldu ama biz durmuyoruz! Ritim sabaha kadar devam! Soner burada!",
+     "spoken": "Gece oldu ama biz durmuyoruz! Ritim sabaha kadar devam! Soner burada!"
+    }
+   ],
+   "transition": [
+    {
+     "file": "assets/dj/rap/transition_0.mp3",
+     "text": "Evet, sa\u011flam par\u00e7ayd\u0131! S\u0131radaki beat daha da sert geliyor!",
+     "spoken": "Evet, sa\u011flam par\u00e7ayd\u0131! S\u0131radaki bit daha da sert geliyor!"
+    },
+    {
+     "file": "assets/dj/rap/transition_1.mp3",
+     "text": "Bak\u0131n, \u015fimdi Kevin MacLeod'dan g\u00fc\u00e7l\u00fc bir ritim geliyor! Sesi a\u00e7\u0131n!",
+     "spoken": "Bak\u0131n, \u015fimdi Kevin Meklaud'dan g\u00fc\u00e7l\u00fc bir ritim geliyor! Sesi a\u00e7\u0131n!"
+    },
+    {
+     "file": "assets/dj/rap/transition_2.mp3",
+     "text": "Hadi bakal\u0131m! Ritim de\u011fi\u015fiyor ama enerji hep yukar\u0131da!",
+     "spoken": "Hadi bakal\u0131m! Ritim de\u011fi\u015fiyor ama enerji hep yukar\u0131da!"
+    },
+    {
+     "file": "assets/dj/rap/transition_3.mp3",
+     "text": "Baslar haz\u0131r m\u0131? Yeni track \u015fimdi giriyor!",
+     "spoken": "Baslar haz\u0131r m\u0131? Yeni trek \u015fimdi giriyor!"
+    }
+   ],
+   "game_road": [
+    {
+     "file": "assets/dj/rap/game_road_0.mp3",
+     "text": "Sultanbeyli Otoban\u0131'nda baslar yank\u0131lan\u0131yor! Tam gaz devam!",
+     "spoken": "Sultanbeyli Otoban\u0131'nda baslar yank\u0131lan\u0131yor! Tam gaz devam!"
+    },
+    {
+     "file": "assets/dj/rap/game_road_1.mp3",
+     "text": "Aydos yoku\u015fu mu? Bu ritimle her yol d\u00fcz gelir!",
+     "spoken": "Aydos yoku\u015fu mu? Bu ritimle her yol d\u00fcz gelir!"
+    }
+   ],
+   "game_traffic": [
+    {
+     "file": "assets/dj/rap/game_traffic_0.mp3",
+     "text": "Trafik dursa da ritim durmaz! Baslar\u0131 a\u00e7, keyfine bak!",
+     "spoken": "Trafik dursa da ritim durmaz! Baslar\u0131 a\u00e7, keyfine bak!"
+    }
+   ],
+   "game_rain": [
+    {
+     "file": "assets/dj/rap/game_rain_0.mp3",
+     "text": "Ya\u011fmur alt\u0131nda sert beatler! \u015eehir havas\u0131 tam oturdu!",
+     "spoken": "Ya\u011fmur alt\u0131nda sert bitler! \u015eehir havas\u0131 tam oturdu!"
+    }
+   ],
+   "game_night": [
+    {
+     "file": "assets/dj/rap/game_night_0.mp3",
+     "text": "Gece sokaklar\u0131, parlak \u0131\u015f\u0131klar ve PlayPulse Rap! Harika ikili!",
+     "spoken": "Gece sokaklar\u0131, parlak \u0131\u015f\u0131klar ve Pley Pals Rep! Harika ikili!"
+    }
+   ],
+   "game_speeding": [
+    {
+     "file": "assets/dj/rap/game_speeding_0.mp3",
+     "text": "Ooo, u\u00e7uyorsun! H\u0131zl\u0131s\u0131n ama kontroll\u00fc ol dostum!",
+     "spoken": "Ooo, u\u00e7uyorsun! H\u0131zl\u0131s\u0131n ama kontroll\u00fc ol dostum!"
+    }
+   ],
+   "game_crash": [
+    {
+     "file": "assets/dj/rap/game_crash_0.mp3",
+     "text": "Aman! Sert oldu! Hemen toparla, yola devam!",
+     "spoken": "Aman! Sert oldu! Hemen toparla, yola devam!"
+    }
+   ],
+   "ad": [
+    {
+     "file": "assets/dj/rap/ad_0.mp3",
+     "text": "Reklam: PlayPulse Kulakl\u0131k! Baslar\u0131 hisset, yolu dinle!",
+     "spoken": "Reklam: Pley Pals Kulakl\u0131k! Baslar\u0131 hisset, yolu dinle!"
+    },
+    {
+     "file": "assets/dj/rap/ad_1.mp3",
+     "text": "Reklam: Turbo Oto Ses! Kabinde konser havas\u0131!",
+     "spoken": "Reklam: Turbo Oto Ses! Kabinde konser havas\u0131!"
+    }
+   ]
+  }
+ },
+ "duo": [
+  {
+   "file": "assets/dj/duo/duo_0.mp3",
+   "stations": [
+    "pop",
+    "rock"
+   ],
+   "text": "Soner: \u0130layda, yollar nas\u0131l? \u2014 \u0130layda: Harika Soner! Yollardaki dostlar, sesi a\u00e7\u0131n! \u2014 Soner: O zaman s\u0131radaki par\u00e7a geliyor, haz\u0131r m\u0131s\u0131n\u0131z? \u2014 \u0130layda: Haz\u0131r\u0131z! Buras\u0131 PlayPulse!"
+  },
+  {
+   "file": "assets/dj/duo/duo_1.mp3",
+   "stations": [
+    "pop",
+    "rock",
+    "rap"
+   ],
+   "text": "\u0130layda: Soner, bu ak\u015fam Sultanbeyli Otoban\u0131 \u00e7ok ak\u0131c\u0131! \u2014 Soner: Aynen \u00f6yle! O zaman m\u00fczik de aks\u0131n, tam gaz devam!"
+  },
+  {
+   "file": "assets/dj/duo/duo_2.mp3",
+   "stations": [
+    "pop",
+    "rock"
+   ],
+   "text": "Soner: Yollardaki dostlar, hangi \u015fark\u0131 gelsin? \u2014 \u0130layda: Hi\u00e7 d\u00fc\u015f\u00fcnme, en enerjik olan\u0131 \u00e7al! \u2014 Soner: Anla\u015ft\u0131k, geliyor!"
+  }
+ ]
+}
